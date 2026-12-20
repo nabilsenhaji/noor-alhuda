@@ -1,0 +1,4 @@
+# Replace the placeholder domain with the verified custom domain before launch.
+User-agent: *
+Allow: /
+Sitemap: https://nabilsenhaji.github.io/noor-alhuda/sitemap.xml
